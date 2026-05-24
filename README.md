@@ -188,3 +188,4 @@ Run the current test suite with:
 - `PROJECT_INTRO_BILINGUAL.md`
 - `INTERVIEW_GUIDE.zh-CN.md`
 - `SHOWCASE.md`
+- `SECURITY.md`
